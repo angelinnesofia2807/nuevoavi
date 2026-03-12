@@ -1,3 +1,5 @@
+import org.gradle.kotlin.dsl.invoke
+
 plugins {
     alias(libs.plugins.android.application)
 }
@@ -49,4 +51,7 @@ dependencies {
     implementation("androidx.browser:browser:1.5.0")
     implementation("com.davemorrissey.labs:subsampling-scale-image-view:3.10.0")
     implementation("com.google.android.material:material:1.11.0")
-    implementation("com.github.PhilJay:MPAndroidChart:v3.1.0")}
+    implementation("com.github.PhilJay:MPAndroidChart:v3.1.0")
+    implementation("com.cloudinary:cloudinary-android:2.3.1")
+    implementation("de.hdodenhof:circleimageview:3.1.0")
+}
